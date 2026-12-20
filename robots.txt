@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mattylll.github.io/cmbhmo-2026-q4-03-article-hmo-rules-mortgage/sitemap.xml
